@@ -49,6 +49,7 @@
           },
           "organizer": { "type": "string", "optional": "omit-key-if-missing" },
           "organizerName": { "type": "string", "optional": "omit-key-if-missing" },
+          "imapInvitations": { "type": "boolean", "optional": "omit-key-if-missing" },
           "attachments": { "type": "boolean", "optional": "omit-key-if-missing" },
           "priority": { "type": "boolean", "optional": "omit-key-if-missing" },
           "privacy": {
@@ -122,6 +123,7 @@
           },
           "organizer": { "type": "string", "optional": true },
           "organizerName": { "type": "string", "optional": true },
+          "imapInvitations": { "type": "boolean", "optional": true },
           "attachments": { "type": "boolean", "optional": true },
           "priority": { "type": "boolean", "optional": true },
           "privacy": {
